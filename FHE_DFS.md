@@ -1,0 +1,1 @@
+Implementation based on the iterative version of the Depth First Search. At each iteration a list of encypted values, which shows existence/non existance of an edge, are created and sent to the client side. Client checks these values and sends the information about existance of an edge
