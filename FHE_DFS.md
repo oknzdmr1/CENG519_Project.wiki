@@ -1,4 +1,0 @@
-Implementation based on the iterative version of the Depth First Search. At each iteration, a vertex is poped from the stack and adjacent vertices of the current vertex are pushed to the stack. However, since encrypted values does not show the adjancency information, at each step these information is obtained from the client side.
-At each iteration of the FHE_DFS, a list of encrypted values, are created and sent to the client side. The list is created from encrypted adjancency values of possible adjacent vertices of the current vertex. Client checks this list and returns answer (a list of boolean values) if there is an edge or not.
-This approach may reveal some information about degree of the vertices in the graph. deg(Ni) > # of true values in the client answer in the i_th iteration. To eliminate this, the communication between client and server can be conducted per iteration per node (instead of per iteration).
-
